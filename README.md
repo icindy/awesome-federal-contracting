@@ -99,6 +99,7 @@ Comparisons:
 - [Federal Acquisition Institute](https://www.fai.gov/) - Training used by the federal acquisition workforce.
 - [How to find opportunities on SAM.gov (OppBeacon guide)](https://oppbeacon.com/guides/how-to-find-federal-contract-opportunities-on-sam-gov) - Walkthrough of SAM.gov search filters.
 - [Sources sought vs. RFI vs. RFP vs. RFQ (OppBeacon guide)](https://oppbeacon.com/guides/sources-sought-vs-rfi-vs-rfp-vs-rfq) - What each notice type means and how to respond.
+- [Bid deadline and addendum statistics (Bidbacker)](https://bidbacker.com/bid-addendum-statistics?utm_source=awesomefedcontracting&utm_medium=github&utm_campaign=bidbacker) - Study of 55 open electrical backup power solicitations (SAM.gov, Texas ESBD) on how often deadlines move and late addenda land, with CSV.
 
 ## Communities
 
