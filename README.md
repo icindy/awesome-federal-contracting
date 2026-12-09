@@ -78,6 +78,7 @@ Comparisons:
 - [GSA CALC+](https://buy.gsa.gov/pricing/) - Labor category rates from GSA schedule contracts, useful for pricing services.
 - [CPARS](https://www.cpars.gov/) - Contractor performance assessments (contractors can view their own).
 - [SBA Small Business Procurement Scorecard](https://www.sba.gov/document/support-small-business-procurement-scorecard-overview) - Agency small business goaling results.
+- [BidAuthor Research Data](https://bidauthor.com/research-data) - Public U.S. federal and SLED procurement index, CC BY 4.0 pricing benchmarks, and zero-auth MCP server.
 
 ## Regulations
 
