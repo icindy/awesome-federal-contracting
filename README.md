@@ -65,6 +65,7 @@ Commercial (most offer a free tier or trial; check each site for current pricing
 - [BGOV (Bloomberg Government)](https://about.bgov.com/) - Contracting, policy, and budget intelligence for larger teams.
 - [GovSpend](https://govspend.com/) - Spending and purchase-order data, strongest for state and local.
 - [OppBeacon](https://oppbeacon.com/) - SAM.gov alerts filtered to your NAICS and set-asides, with an AI bid/no-bid summary that cites the solicitation text.
+- [The Ultimate Tenders App](https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/sam-gov-bid-deadlines) - Search SAM.gov by state and NAICS code and view response deadlines in a chosen time zone when the notice includes a UTC offset.
 
 Comparisons:
 
