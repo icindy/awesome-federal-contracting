@@ -78,6 +78,7 @@ Comparisons:
 - [GSA CALC+](https://buy.gsa.gov/pricing/) - Labor category rates from GSA schedule contracts, useful for pricing services.
 - [CPARS](https://www.cpars.gov/) - Contractor performance assessments (contractors can view their own).
 - [SBA Small Business Procurement Scorecard](https://www.sba.gov/document/support-small-business-procurement-scorecard-overview) - Agency small business goaling results.
+- [Iterati Labs Per Diem](https://perdiem.iterati.app/) - Looks up US GSA lodging and meal rates by ZIP, city, or county and calculates reimbursements for multi-day trips.
 
 ## Regulations
 
