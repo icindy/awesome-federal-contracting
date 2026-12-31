@@ -48,6 +48,7 @@ Federal contracting info is spread across dozens of .gov sites and vendor tools.
 - [Veteran contracting assistance](https://www.sba.gov/federal-contracting/contracting-assistance-programs/veteran-contracting-assistance-programs) - VOSB and SDVOSB programs.
 - [Set-aside types explained (OppBeacon guide)](https://oppbeacon.com/guides/set-aside-types-8a-hubzone-sdvosb-wosb) - Plain-English comparison of 8(a), HUBZone, SDVOSB, and WOSB set-asides.
 - [Open opportunities by set-aside (OppBeacon)](https://oppbeacon.com/set-asides) - Free pages listing current SAM.gov notices grouped by set-aside type.
+- [SBA Size Standard Checker (Shaavir)](https://www.shaavir.com/tools/sba-size-standard-checker) - Free check of whether a business counts as small under the SBA size standard for a NAICS code.
 
 ## Opportunity Search and Alerts
 
@@ -76,6 +77,10 @@ Comparisons:
 
 - [USAspending award search](https://www.usaspending.gov/search) - See who won similar work, for how much, and when.
 - [GSA CALC+](https://buy.gsa.gov/pricing/) - Labor category rates from GSA schedule contracts, useful for pricing services.
+- [Contract Flow (Shaavir)](https://www.shaavir.com/tools/contract-flow/) - Free map of FY2026 federal contract obligations across 32 NAICS industries, with top buying agencies, five-year trends, and leading suppliers.
+- [Labor Rate Checker (Shaavir)](https://www.shaavir.com/tools/labor-rate-checker) - Free comparison of GSA CALC+ ceiling rates with BLS median wages for common contracting occupations.
+- [Wrap Rate Calculator (Shaavir)](https://www.shaavir.com/tools/wrap-rate-calculator) - Free fully burdened labor rate calculator (fringe, overhead, G&A, fee) that compares the result with GSA ceiling rates.
+- [Burn Rate Calculator (Shaavir)](https://www.shaavir.com/tools/burn-rate-cliff/) - Free check of a federal contract's obligations against its ceiling and months remaining, useful for spotting recompetes.
 - [CPARS](https://www.cpars.gov/) - Contractor performance assessments (contractors can view their own).
 - [SBA Small Business Procurement Scorecard](https://www.sba.gov/document/support-small-business-procurement-scorecard-overview) - Agency small business goaling results.
 
